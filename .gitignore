@@ -1,0 +1,23 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.elf
+*.map
+*.list
+*.bin
+*.hex
+
+# IDE / OS
+.metadata/
+*.launch
+.DS_Store
+Thumbs.db
+
+# KiCad backup
+*-backups/
+*.kicad_prl
+_autosave-*
+fp-info-cache
