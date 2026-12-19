@@ -110,11 +110,3 @@ hardware/kicad/  # project skematik KiCad
 | Kiri / kanan | Ganti nilai | Belok | – |
 | KEY (PA0) | Mulai | Pause | Lanjut / kembali ke menu |
 
-## Anggota kelompok
-
-- Muhammad Shofwan Raditya (101032400091)
-- Deo Prima Listiono (101032400015)
-- Raditputra Aryasina (101032400247)
-- Diaul Nazriel Akbar (101032430030)
-
-Dosen: Medina D. Nastiti, S.Kom., M.Kom.
